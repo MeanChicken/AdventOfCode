@@ -1,0 +1,6 @@
+# Hide task directories as instructed in About section in AoC
+**/task
+
+
+# Ignore compiled binaries
+**/bin
